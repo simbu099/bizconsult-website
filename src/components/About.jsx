@@ -10,6 +10,8 @@ const benefitIcons = {
   Layers,
 };
 
+const base = import.meta.env.BASE_URL;
+
 export default function About({ onLearnMore }) {
   const sectionRef = useRef(null);
   const { scrollYProgress } = useScroll({
@@ -35,7 +37,7 @@ export default function About({ onLearnMore }) {
         >
           <div className="relative overflow-hidden rounded-[28px] border-4 border-white bg-brand-cream shadow-xl">
             <img
-              src="/images/about-meeting.png"
+              src={`${base}images/about-meeting.png`}
               alt="BizConsult strategy team presentation"
               className="block h-[320px] w-full object-cover sm:h-[420px]"
             />

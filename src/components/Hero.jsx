@@ -4,6 +4,7 @@ import { ArrowRight, Play } from 'lucide-react';
 import { MagneticButton } from './MotionHelpers';
 
 const chartBars = [28, 42, 58, 76, 96];
+const base = import.meta.env.BASE_URL;
 
 export default function Hero({ onWatchStory }) {
   const sectionRef = useRef(null);
@@ -36,7 +37,10 @@ export default function Hero({ onWatchStory }) {
     >
       {/* Parallax blur-to-clear corporate office backdrop */}
       <motion.div
-        style={{ y: bgY, backgroundImage: "url('/images/hero-office-bg.png')" }}
+        style={{
+          y: bgY,
+          backgroundImage: `url('${base}images/hero-office-bg.png')`,
+        }}
         initial={{ opacity: 0, filter: 'blur(14px)', scale: 1.06 }}
         animate={{ opacity: 0.22, filter: 'blur(2px)', scale: 1 }}
         transition={{ duration: 1.2, ease: 'easeOut' }}
@@ -160,7 +164,7 @@ export default function Hero({ onWatchStory }) {
           </motion.svg>
 
           <motion.img
-            src="/images/hero-consultant.png"
+            src={`${base}images/hero-consultant.png`}
             alt="BizConsult lead business consultant"
             initial={{ opacity: 0, scale: 0.9, y: 24 }}
             animate={{
