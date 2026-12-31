@@ -20,7 +20,10 @@ const serviceIcons = {
 
 export default function Services({ onSelectService }) {
   return (
-    <section id="services" className="bg-brand-cream py-16 sm:py-20 lg:py-24">
+    <section
+      id="services"
+      className="bg-brand-cream pt-8 pb-16 sm:pt-10 sm:pb-20 lg:pt-12 lg:pb-24"
+    >
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
           <motion.p

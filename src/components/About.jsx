@@ -24,7 +24,7 @@ export default function About({ onLearnMore }) {
     <section
       ref={sectionRef}
       id="about"
-      className="overflow-hidden bg-brand-cream py-16 sm:py-20 lg:py-24"
+      className="overflow-hidden bg-brand-cream pt-16 pb-8 sm:pt-20 sm:pb-10 lg:pt-24 lg:pb-12"
     >
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12">
         <motion.div

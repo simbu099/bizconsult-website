@@ -47,7 +47,7 @@ export default function Hero({ onWatchStory }) {
         className="pointer-events-none absolute inset-0 bg-cover bg-center"
       />
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 pt-10 pb-14 sm:px-6 lg:grid-cols-12 lg:py-16">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-8 px-4 pt-7 pb-9 sm:px-6 lg:grid-cols-12 lg:py-10">
         <div className="z-10 lg:col-span-6">
           <motion.p
             initial={{ opacity: 0, y: 12 }}
@@ -117,7 +117,7 @@ export default function Hero({ onWatchStory }) {
         {/* Right 3D parallax visual */}
         <motion.div
           style={{ y: consultantY }}
-          className="relative flex min-h-[360px] items-end justify-center lg:col-span-6 lg:min-h-[500px]"
+          className="relative flex min-h-[300px] items-end justify-center lg:col-span-6 lg:min-h-[380px]"
         >
           <motion.svg
             style={{ scale: curveScale }}
@@ -181,7 +181,7 @@ export default function Hero({ onWatchStory }) {
               rotateY: { type: 'spring', stiffness: 120, damping: 18 },
             }}
             style={{ transformPerspective: 900 }}
-            className="relative z-10 max-h-[380px] w-auto object-contain drop-shadow-[0_20px_35px_rgba(20,34,31,0.18)] sm:max-h-[470px]"
+            className="relative z-10 max-h-[300px] w-auto object-contain drop-shadow-[0_20px_35px_rgba(20,34,31,0.18)] sm:max-h-[360px]"
           />
         </motion.div>
       </div>
